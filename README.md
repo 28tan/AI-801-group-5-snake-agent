@@ -41,7 +41,7 @@ python -m pip install -r requirements.txt
 ### Change to MDP folder
 
 ```powershell
-cd D:\projects\pythonProjects\PythonProject\MDP_Reward
+cd mdpagnet
 ```
 
 ### Watch MDP play
@@ -90,7 +90,7 @@ python evaluate.py --games 1000 --seed 42 --no-display
 ### Change to DQN folder
 
 ```powershell
-cd D:\projects\pythonProjects\PythonProject\dqagent
+cd dqagent
 ```
 
 
@@ -170,14 +170,14 @@ The existing training commands above are kept for reference. Training code was n
 ### Step 1 — Evaluate MDP
 
 ```powershell
-cd D:\projects\pythonProjects\PythonProject\MDP_Reward
+cd mdpagnet
 python evaluate.py --games 100 --seed 42 --fps 30
 ```
 
 ### Step 2 — Train DQN
 
 ```powershell
-cd D:\projects\pythonProjects\PythonProject\dqagent
+cd dqagent
 python train.py --episodes 2000 --seed 42
 ```
 
