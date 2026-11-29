@@ -31,7 +31,11 @@ These folders are inside `finalResults/`:
 - `Eval.ipynb` is the original evaluation notebook.
 
 # Snake AI Project — Commands
+### Install dependencies
 
+```powershell
+python -m pip install -r requirements.txt
+```
 ## 1. MDP Reward Agent
 
 ### Change to MDP folder
@@ -89,11 +93,7 @@ python evaluate.py --games 1000 --seed 42 --no-display
 cd D:\projects\pythonProjects\PythonProject\dqagent
 ```
 
-### Install dependencies
 
-```powershell
-python -m pip install -r requirements.txt
-```
 
 ### Train DQN
 
